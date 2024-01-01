@@ -8,11 +8,16 @@ DO NOT BRING
 - 2.5 gallons of water a day - we already pay for water and those bottles are a mess to clean up
 - huge tents unless you want to camp outside - the height is 8' of the structure and it's shared with everyone else.  really - you aren't going to be there other than sleeping - you don't need a house
 - big fans - they don't do anything usually than blast you with high speed dust.
+- vinegar - in spite of what you read you won't melt.  we have a communal large jug for cooking and spray down
+- high end masks like you'd use for woodworking with exotic woods - they clog quickly in the dust
+
+Be careful about electric bikes - in the city you need to limit them to 5 mph.
 
 BRING
 
 - garbage bags for your stuff and trash
 - **A CUP.  DO NOT SHOW UP WITHOUT A DRINK CUP**
+- toothpaste/toothbrush (people forget this a _lot_)
 - hand sanitizer
 - 'lunch' and 'breakfast' for most days - buy less than you think you need.  For me - I bring instant noodles for 'breakfast' and skip lunch.
 - tissues - it's super-dusty
@@ -39,7 +44,7 @@ BRING
 - someplace for your stuff, either a sealed tent or a [ShiftPod](https://shiftpod.com/shiftpod/shelter).  Ice fishing tents seem to work great too - but it all depends on your sleep schedule.
 - 10-12" lag bolts - DO NOT BRING REBAR, rebar is almost impossible to remove.  DO NOT BRING WEIGHTS/ROCKS.  That's just stupid.  :)
 - [Air Mattress](https://www.amazon.com/King-Koil-Twin-Mattress-Built/dp/B0957T9B41/ref=sr_1_2_sspa?crid=2BGS3FTS5EISO&keywords=air+mattress&qid=1695506918&sprefix=air+matr%2Caps%2C114&sr=8-2-spons&ufe=app_do%3Aamzn1.fos.18ed3cb5-28d5-4975-8bc7-93deae8f9840&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) if you want.  the playa dust is soft already, but people seem to love the larger mattresses with integrated pumps.  The cheap $20 mattresses from sporting good stores deflate in hours.  Get the larger/taller mattress so you have more leakage space and can coast for days.
-- a sleeping bag rated at least 40F.  DO NOT BRING SHEETS.  DO NOT BRING BLANKETS.  if it's cold, you'll need this.
+- a sleeping bag rated at least 40F.  DO NOT BRING SHEETS.  DO NOT BRING BLANKETS.  they slide around on the mattress unless you are really OCD and don't work well.  if it's cold, you'll need this.
 - a [headlamp](https://www.amazon.com/Flashlight-LHKNL-Ultra-Light-Rechargeable-Waterproof/dp/B08D66HCXW/ref=sr_1_1_sspa?crid=273EJ72RD68I4&keywords=rechargeable+headlamp+led&qid=1695506296&sprefix=rechareable+head+lamp+led%2Caps%2C108&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) or two.
 - [goggles](https://www.amazon.com/LOEO-Motorcycle-Dustproof-Waterproof-Motocross/dp/B098JGY9RM/ref=sr_1_1_sspa?crid=PV1S2MRB7018&keywords=dust+goggles&qid=1695506373&sprefix=dust+googles%2Caps%2C114&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) 
 
